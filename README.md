@@ -88,9 +88,9 @@ TimeSeriesAnalysis/
 
 ---
 <h2><a class="anchor" id="dashboard"></a>Dashboard</h2>
+<img width="1906" height="1050" alt="Screenshot 2026-03-30 201235" src="https://github.com/user-attachments/assets/aa7ca926-58f3-40c7-adc2-e7d91d01d96e" />
+<img width="1905" height="1037" alt="Screenshot 2026-03-30 201603" src="https://github.com/user-attachments/assets/37194065-fa5a-48fa-81bd-2da96c5ac0af" />
 
-![Dashboard View 1](dashboard1.png)
-![Dashboard View 2](dashboard2.png)
 
 - Real-time model training progress
 - Side-by-side multi-model RMSE/MSE assessment
