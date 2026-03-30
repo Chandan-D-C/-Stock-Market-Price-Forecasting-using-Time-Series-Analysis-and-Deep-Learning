@@ -1,0 +1,63 @@
+<!-- Hero Landing Page -->
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aetheric Quant | Predictive Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#060e20", "surface-container-high": "#141f38", "secondary": "#c180ff", "on-secondary-fixed": "#4f0089", "tertiary": "#c5ffc9",
+              "tertiary-container": "#6bff8f", "primary-fixed-dim": "#5391ff", "surface-tint": "#85adff", "secondary-container": "#6f00be", "on-tertiary-container": "#005f28",
+              "secondary-dim": "#9c48ea", "surface-bright": "#1f2b49", "surface-container-low": "#091328", "on-secondary-container": "#e9cdff", "inverse-on-surface": "#4d556b",
+              "on-primary": "#002c66", "inverse-surface": "#faf8ff", "primary": "#85adff", "error-container": "#a70138", "on-tertiary-fixed-variant": "#006a2d",
+              "surface-container-highest": "#192540", "secondary-fixed-dim": "#dbb4ff", "outline-variant": "#40485d", "on-primary-container": "#002150", "on-secondary": "#33005b",
+              "on-primary-fixed-variant": "#002a62", "secondary-fixed": "#e5c6ff", "inverse-primary": "#005bc4", "background": "#060e20", "tertiary-fixed": "#6bff8f",
+              "primary-container": "#6e9fff", "surface-container": "#0f1930", "primary-fixed": "#6e9fff", "surface-container-lowest": "#000000", "outline": "#6d758c",
+              "primary-dim": "#699cff", "on-error": "#490013", "on-error-container": "#ffb2b9", "tertiary-fixed-dim": "#5bf083", "on-background": "#dee5ff",
+              "error-dim": "#d73357", "on-tertiary": "#00692c", "on-surface-variant": "#a3aac4", "on-secondary-fixed-variant": "#7511c3", "surface-variant": "#192540",
+              "error": "#ff6e84", "on-tertiary-fixed": "#004a1d", "tertiary-dim": "#5bf083", "on-primary-fixed": "#000000", "on-surface": "#dee5ff", "surface": "#060e20"
+            },
+            fontFamily: { "headline": ["Space Grotesk"], "body": ["Inter"], "label": ["Inter"] }
+          }
+        }
+      }
+    </script>
+<style>
+      .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+      .glass-card { background: rgba(25, 37, 64, 0.4); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
+      .neon-glow-primary { box-shadow: 0 0 20px rgba(133, 173, 255, 0.15); }
+      .asymmetric-grid { display: grid; grid-template-columns: 1fr 380px; gap: 1.5rem; }
+      @media (max-width: 1280px) { .asymmetric-grid { grid-template-columns: 1fr; } }
+      body { min-height: max(884px, 100dvh); }
+    </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 selection:text-primary min-h-screen pb-24 md:pb-0">
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 h-20 bg-gradient-to-b from-[#091328] to-transparent shadow-[0_0_48px_0_rgba(105,156,255,0.06)]">
+<div class="flex items-center gap-4">
+<span class="text-[#dee5ff] font-['Space_Grotesk'] tracking-widest uppercase text-sm">Synthetic Oracle</span>
+<div class="h-6 w-[1px] bg-outline-variant/30 hidden md:block"></div>
+<h1 class="text-[#85adff] font-['Space_Grotesk'] font-bold tracking-tight text-2xl">Aetheric Quant</h1>
+</div>
+</header>
+<main class="pt-24 px-6 lg:pl-28 max-w-[1600px] mx-auto pb-12">
+<section class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-10">
+<div>
+<h2 class="font-headline text-3xl font-bold text-on-surface tracking-tight">Market Forecasting</h2>
+<p class="text-on-surface-variant font-body mt-1">Real-time predictive analysis via Aetheric Core v4.2.0</p>
+</div>
+<div class="flex flex-wrap items-center gap-3">
+<a href="dashboard.html" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-primary to-secondary text-on-primary-fixed border-none hover:opacity-90 transition-all active:scale-95 text-xs font-bold uppercase tracking-wider">Open Dashboard</a>
+<a href="models.html" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-primary to-secondary text-on-primary-fixed border-none hover:opacity-90 transition-all active:scale-95 text-xs font-bold uppercase tracking-wider">Models Deep-Dive</a>
+<a href="analytics.html" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-primary to-secondary text-on-primary-fixed border-none hover:opacity-90 transition-all active:scale-95 text-xs font-bold uppercase tracking-wider">AI Analytics</a>
+<a href="terminal.html" class="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-primary to-secondary text-on-primary-fixed border-none hover:opacity-90 transition-all active:scale-95 text-xs font-bold uppercase tracking-wider">Terminal</a>
+</div>
+</section>
+</main>
+</body></html>
