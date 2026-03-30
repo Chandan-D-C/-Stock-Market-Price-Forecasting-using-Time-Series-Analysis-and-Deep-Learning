@@ -4,5 +4,6 @@ numpy
 plotly
 statsmodels
 scikit-learn
-prophet
-tensorflow-cpu
+# Optional dependencies (often fail in Streamlit Cloud due to 1GB memory limit):
+# prophet
+# tensorflow-cpu
